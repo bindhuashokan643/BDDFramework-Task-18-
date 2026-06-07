@@ -1,0 +1,8 @@
+pytest-bdd
+pytest-html
+selenium
+allure-pytest-bdd
+pytest
+webdriver-manager
+behave
+allure-python-commons
