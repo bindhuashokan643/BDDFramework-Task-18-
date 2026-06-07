@@ -3,6 +3,6 @@ pytest-html
 selenium
 allure-pytest-bdd
 pytest
-webdriver-manager
+webdriver-manager 
 behave
 allure-python-commons
